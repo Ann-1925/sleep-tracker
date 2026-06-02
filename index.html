@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Трекер сна</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>😴 Трекер сна</h1>
+        
+        <div class="instruction">👆 Сначала выбери день, потом нажми «Лечь спать»</div>
+
+        <div class="day-selector" id="daySelector">
+            <!-- Дни будут добавляться через JS -->
+        </div>
+        
+        <div class="buttons">
+            <button class="sleep-btn" onclick="sleepTime()" id="sleepBtn">Лечь спать</button>
+            <button class="wake-btn" onclick="wakeTime()" id="wakeBtn">Проснуться</button>
+        </div>
+
+        <div id="sleepTimeDisplay" class="sleep-time">Нет активного сна</div>
+
+        <div class="chart-section">
+            <div class="chart" id="chart">
+                <!-- Бары будут добавляться через JS -->
+            </div>
+        </div>
+
+        <div id="selectedInfo" class="selected-info">👆 Нажми на столбик</div>
+
+        <div id="stats" class="stats">Среднее: —</div>
+
+        <div class="reset-btn" onclick="resetData()">Сбросить всё</div>
+
+        <div class="note">Все данные сохраняются</div>
+    </div>
+</body>
+</html>
